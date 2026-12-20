@@ -6,6 +6,9 @@ I've been in the IT world since 2006, and somehow, there's always something new 
 
 Most of my days revolve around IT infrastructure, cybersecurity, cloud technologies, and keeping things running smoothly.
 
+### ☕ Life Beyond IT
+
+Outside work, I enjoy a good cup of coffee, exploring new places, trying different foods, and playing games. Nothing too fancy, just enjoying the little things in life. 😎
 
 ---
 
