@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey, I'm Iman\! 👋
 
-<!--
-**nimanhid/nimanhid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just a regular IT guy from Indonesia 🇮🇩 who loves messing around with technology.
 
-Here are some ideas to get you started:
+I've been in the IT world since 2006, and somehow, there's always something new to learn (or something broken to fix 😅).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my days revolve around IT infrastructure, cybersecurity, cloud technologies, and keeping things running smoothly.
+
+### 🧑‍💻 Things I'm Into
+
+- 🔐 Cybersecurity & Information Security
+- 🖥️ Servers, Networks & Infrastructure
+- ☁️ Microsoft 365 & Cloud Stuff
+- ⚙️ PowerShell, Scripting & Automation
+- 🛠️ Troubleshooting things that probably worked yesterday
+
+### 🌱 What I'm Up To
+
+- Learning new tools and technologies
+- Playing around with scripts and automation
+- Exploring cybersecurity and security tools
+- Sharing random IT stuff I find useful
+
+### ☕ A Little More About Me
+
+- 📍 Surabaya, Indonesia 🇮🇩
+- 💻 IT guy since 2006
+- 🤓 Curious about pretty much anything tech\-related
+- 🔧 I enjoy figuring out how things work (and why they don't)
+
+---
+
+💡 *Still learning, still experimenting, and occasionally wondering why something stopped working after a reboot.* 😄
+
